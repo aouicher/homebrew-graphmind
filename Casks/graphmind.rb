@@ -1,14 +1,14 @@
 cask "graphmind" do
-  version "0.3.15"
+  version "0.3.16"
 
   on_arm do
-    url "https://github.com/aouicher/graphmind/releases/download/v0.3.15/GraphMind-macos-arm64.dmg"
-    sha256 "505886116323b448ad7ec452a43c7414c0e305965bbc404830f679b399781964"
+    url "https://github.com/aouicher/graphmind/releases/download/v0.3.16/GraphMind-macos-arm64.dmg"
+    sha256 "397baeabb671a280e052dc754b160ec0e49f16de51bac0ff4a70a5338ccb67ae"
   end
 
   on_intel do
-    url "https://github.com/aouicher/graphmind/releases/download/v0.3.15/GraphMind-macos-x64.dmg"
-    sha256 "7d50cd84898ba981d15a7215eca86c3ec36511b74b31958d3422d65598cbff09"
+    url "https://github.com/aouicher/graphmind/releases/download/v0.3.16/GraphMind-macos-x64.dmg"
+    sha256 "0d6d6fbea99a4b9da1b035007f6c6205a23d88e5ec1b685ba966f49f7c3d6390"
   end
 
   name "GraphMind"
