@@ -2,21 +2,21 @@ class Graphmind < Formula
   desc "Local-first code intelligence CLI with MCP server"
   homepage "https://github.com/aouicher/graphmind"
   license "MIT"
-  version "0.3.22"
+  version "0.3.23"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/aouicher/graphmind/releases/download/v0.3.22/graphmind-cli-macos-arm64"
-      sha256 "2154b1fd201340d77ea6bb6e80d6e797f2f08218fe7a1221d0c99129aaaeae4e"
+      url "https://github.com/aouicher/graphmind/releases/download/v0.3.23/graphmind-cli-macos-arm64"
+      sha256 "bf758a6a22166af16965c0906b2b3dee70c6a10ac04175a211ac9f122bcdd49f"
     else
-      url "https://github.com/aouicher/graphmind/releases/download/v0.3.22/graphmind-cli-macos-x64"
-      sha256 "8ff04d0efc0903fcf029467229aa40fdab36a709160f391f658c0247cb27410f"
+      url "https://github.com/aouicher/graphmind/releases/download/v0.3.23/graphmind-cli-macos-x64"
+      sha256 "768271975eeba072df7d9c0a4a820838ddbc78046793e6620dd184b5de347e9a"
     end
   end
 
   on_linux do
-    url "https://github.com/aouicher/graphmind/releases/download/v0.3.22/graphmind-cli-linux-x64"
-    sha256 "25b31d1b125e82e86f550bc8f8cec5c6d1e4d170c424eae8a9e69ba43161c412"
+    url "https://github.com/aouicher/graphmind/releases/download/v0.3.23/graphmind-cli-linux-x64"
+    sha256 "5a403c28e18f16791bda57223e0ab8d0768a225195f958c3544fcb5886c16815"
   end
 
   def install
